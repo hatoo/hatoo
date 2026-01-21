@@ -5,3 +5,11 @@ resume.pdf: resume.md
 	-V fontsize=10.5pt \
 	-V geometry:margin=1in \
 	-o resume.pdf
+
+resume-jp.pdf: resume-jp.md
+	pandoc resume-jp.md \
+  --standalone \
+  --pdf-engine=lualatex \
+  -V mainfont="Noto Sans CJK JP" \
+  -V geometry=margin=1in \
+  -o resume-jp.pdf
