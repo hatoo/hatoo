@@ -31,15 +31,15 @@ Strong background in **algorithms, concurrency, and performance optimization**, 
 
 ## Experience
 
+### **estie., Inc.**, Tokyo, Japan (2023 May-August)
+**Software Engineer** 
+- Developed Rust-based backend systems.
+
 ### **SoundHound KK**, Tokyo, Japan (2019–2023)  
 **Software Engineer**
 - Developed Japanese-language components for large-scale voice recognition systems.
 - Built an automated AI testing platform adopted as an internal standard.
 
-### **estie., Inc.**, Tokyo, Japan  
-**Software Engineer** | 2023 May-August
-- Developed Rust-based backend systems.
-
 ## Education
 
-**B.S. in Information Science**, The University of Electro-Communications, Tokyo, Japan
+**B.S. in Engineering**, 2016 The University of Electro-Communications, Tokyo, Japan
