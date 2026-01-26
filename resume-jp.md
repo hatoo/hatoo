@@ -3,11 +3,11 @@
 
 Email: hato2000@gmail.com
 
-GitHub: https://github.com/hatoo  
-Zenn: https://zenn.dev/hatoo  
-Qiita: https://qiita.com/hatoo@github
+GitHub: [https://github.com/hatoo](https://github.com/hatoo)  
+Zenn: [https://zenn.dev/hatoo](https://zenn.dev/hatoo)  
+Qiita: [https://qiita.com/hatoo@github](https://qiita.com/hatoo@github)
 
-## 概要（Summary）
+## 概要
 
 Rustを中心とした**システムエンジニア**。  
 **高性能ネットワーキング、非同期システム、低レイヤ設計**を専門とする。
@@ -18,7 +18,7 @@ GitHub **10k+ stars** を獲得するOSSを継続的に開発・保守。
 **アルゴリズム、並行処理、パフォーマンス最適化**に強みを持ち、  
 長期的なオープンソース活動を通じて実践的な設計・実装力を培っている。
 
-## 技術スキル（Technical Skills）
+## 技術スキル
 
 - **言語:** Rust（エキスパート）
 - **システム・性能:** 非同期処理／並行処理、プロファイリング・ベンチマーク、  
@@ -27,7 +27,7 @@ GitHub **10k+ stars** を獲得するOSSを継続的に開発・保守。
 - **その他:** Vulkan、GPUレイトレーシング、データ構造・アルゴリズム  
   （AtCoder レーティング **1797**、最高 **1816**）
 
-## オープンソース活動（Open Source）
+## オープンソース活動
 
 ### **oha** — 高性能HTTP負荷生成ツール（Rust）
 - モダンかつ高性能なHTTPロードテストツールの開発者・主要メンテナ。
@@ -38,10 +38,11 @@ GitHub **10k+ stars** を獲得するOSSを継続的に開発・保守。
 - **http-mitm-proxy:** Rust製HTTP MITMプロキシライブラリ
 - **rene:** Rustのみで実装したVulkanレイトレーシングレンダラ
 
-## 職務経歴（Experience）
+## 職務経歴
 
 ### **estie株式会社**（東京）｜2023年5月–8月  
 **ソフトウェアエンジニア**
+
 #### 業務内容
 
 - Rust を用いたバックエンドシステムの設計および実装
